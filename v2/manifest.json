@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "revision": 1795716385,
-  "dataVersion": "pvpoke-2026-11-17 14:44:05",
+  "revision": 1795968459,
+  "dataVersion": "pvpoke-2026-11-24 16:56:51",
   "file": "game_data.json",
-  "size": 2033827,
-  "sha256": "420edca8a507f0f92b70df4ad1b7847698ece47f798be91085bcd285718cdf24",
-  "signature": "OBWEsjckLLGVZRoFUna6YGhdjSFYOzMqyixfF6nJ+VMw+r/1LdQAGynmB5sACl23ksv/YM/JWxd7DOU6XFXjCQ=="
+  "size": 2033791,
+  "sha256": "e0744caa460821de836dce04ec86d093cfa5e056a41384ca993ce559deb2e7c2",
+  "signature": "hKnqTkim8Dz5ri1RY37A5zLcWXDBnDsRkSKibD48lU5QrlLE23kBV1c2c/uzM02vT4ziwYFmq2Gvta0uhK7HBQ=="
 }
